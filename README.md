@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35747969/README.md)
 # About Me
 
 > 안녕하세요, AI 보안을 향해 공부 중인 **동규**입니다.
