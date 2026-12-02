@@ -35,14 +35,8 @@
 
 - 설명: HTML과 외부 CSS 파일로 만든 자기소개 웹페이지
 - 사용 기술: HTML, CSS
-- 링크: (여기에 링크 입력)
+- 링크: [자기소개페이지1.zip](https://github.com/user-attachments/files/35748127/1.zip)
 
-<!-- 작품이 더 있으면 아래처럼 추가
-## 작품 제목 2
-- 설명:
-- 사용 기술:
-- 링크:
--->
 
 ## 목표
 - 컴퓨터보안 엔지니어로 성장하기
@@ -50,5 +44,5 @@
 - 보안 관련 자격증 취득하기
 
 ## 연락처
-- Email: (이메일 입력)
-- GitHub: (본인 GitHub 주소 입력)
+- Email: donggyugwag81@gmail.com
+- GitHub: https://github.com/dg040721
