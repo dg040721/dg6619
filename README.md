@@ -43,7 +43,7 @@
 **"밤새 코딩하는 나" – AI로 만든 캐릭터 일러스트**
 
 <p align="center">
-  <img src="images/ai-character.jpeg" alt="AI로 만든 밤에 코딩하는 캐릭터 일러스트" width="420">
+  <img src="ai-character.jpeg" alt="AI로 만든 밤에 코딩하는 캐릭터 일러스트" width="420">
 </p>
 
 - 사용 도구: Dreamina AI (이미지 생성)
